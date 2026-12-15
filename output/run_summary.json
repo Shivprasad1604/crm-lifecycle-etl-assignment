@@ -1,0 +1,151 @@
+{
+  "as_of": "2026-11-16",
+  "rule_version": "v1",
+  "rule_sha256": "8da0e2ea5fe6235d8b8144c4e60b0663e6b517b0af22c9896bb35a1b91e11446",
+  "run_id": 61,
+  "counts": {
+    "leads": {
+      "raw": 259,
+      "quarantined": 9,
+      "merged_duplicates": 10,
+      "clean": 240
+    },
+    "activities": {
+      "raw": 963,
+      "quarantined": 21,
+      "clean": 942
+    },
+    "opportunities": {
+      "raw": 99,
+      "quarantined": 0,
+      "clean": 99
+    },
+    "orders": {
+      "raw": 68,
+      "quarantined": 2,
+      "clean": 66
+    },
+    "tickets": {
+      "raw": 82,
+      "quarantined": 1,
+      "clean": 81
+    },
+    "routed": {
+      "leads": 240
+    }
+  },
+  "queue_sizes": {
+    "Inside Sales": 57,
+    "Enterprise Sales": 20,
+    "Customer Success (Onboarding)": 16,
+    "Service": 7,
+    "Renewals": 9,
+    "Win-back": 15,
+    "Account Management": 15,
+    "Marketing Nurture": 84,
+    "Reactivation": 17
+  },
+  "suppressed_contacts": 18,
+  "audits": [
+    {
+      "check": "conservation:leads",
+      "status": "PASS",
+      "detail": "raw=259 clean=240 quarantined=9 merged=10"
+    },
+    {
+      "check": "conservation:activities",
+      "status": "PASS",
+      "detail": "raw=963 clean=942 quarantined=21"
+    },
+    {
+      "check": "conservation:opportunities",
+      "status": "PASS",
+      "detail": "raw=99 clean=99 quarantined=0"
+    },
+    {
+      "check": "conservation:orders",
+      "status": "PASS",
+      "detail": "raw=68 clean=66 quarantined=2"
+    },
+    {
+      "check": "conservation:tickets",
+      "status": "PASS",
+      "detail": "raw=82 clean=81 quarantined=1"
+    },
+    {
+      "check": "reject_rate:leads",
+      "status": "PASS",
+      "detail": "3.5% quarantined (limit 20%)"
+    },
+    {
+      "check": "reject_rate:activities",
+      "status": "PASS",
+      "detail": "2.2% quarantined (limit 20%)"
+    },
+    {
+      "check": "reject_rate:opportunities",
+      "status": "PASS",
+      "detail": "0.0% quarantined (limit 20%)"
+    },
+    {
+      "check": "reject_rate:orders",
+      "status": "PASS",
+      "detail": "2.9% quarantined (limit 20%)"
+    },
+    {
+      "check": "reject_rate:tickets",
+      "status": "PASS",
+      "detail": "1.2% quarantined (limit 20%)"
+    },
+    {
+      "check": "orphans:fct_activity",
+      "status": "PASS",
+      "detail": "0 rows without a lead"
+    },
+    {
+      "check": "orphans:fct_opportunity",
+      "status": "PASS",
+      "detail": "0 rows without a lead"
+    },
+    {
+      "check": "orphans:fct_order",
+      "status": "PASS",
+      "detail": "0 rows without a lead"
+    },
+    {
+      "check": "orphans:fct_ticket",
+      "status": "PASS",
+      "detail": "0 rows without a lead"
+    },
+    {
+      "check": "unique_email",
+      "status": "PASS",
+      "detail": "0 emails on more than one golden lead"
+    },
+    {
+      "check": "one_route_per_lead",
+      "status": "PASS",
+      "detail": "leads=240 routed=240"
+    },
+    {
+      "check": "known_teams",
+      "status": "PASS",
+      "detail": "0 rows routed to an unknown team"
+    },
+    {
+      "check": "customer_stage_consistency",
+      "status": "PASS",
+      "detail": "0 leads whose stage group contradicts their orders"
+    },
+    {
+      "check": "escalations_suppressed",
+      "status": "PASS",
+      "detail": "0 leads with critical tickets still marketable"
+    },
+    {
+      "check": "stage_drift",
+      "status": "PASS",
+      "detail": "vs 2026-11-15: all stages within \u00b150%"
+    }
+  ]
+}

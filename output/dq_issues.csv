@@ -1,0 +1,762 @@
+source_file,record_id,field,issue_code,severity,original_value,cleaned_value
+activities.csv,A00017,activity_date,date_format_fixed,fix,04/10/2026,2026-10-04
+activities.csv,A00017,activity_date,date_ambiguous,warn,04/10/2026,2026-10-04
+activities.csv,A00021,activity_date,date_format_fixed,fix,02-Nov-2026,2026-11-02
+activities.csv,A00023,activity_date,date_format_fixed,fix,20-Oct-2026,2026-10-20
+activities.csv,A00029,activity_date,date_format_fixed,fix,13-Oct-2026,2026-10-13
+activities.csv,A00048,activity_date,activity_before_lead_created,warn,2026-09-27,lead created 2026-10-11
+activities.csv,A00049,activity_date,activity_before_lead_created,warn,2026-09-28,lead created 2026-10-11
+activities.csv,A00050,activity_date,date_format_fixed,fix,05-Nov-2026,2026-11-05
+activities.csv,A00052,activity_date,date_format_fixed,fix,28-Oct-2026,2026-10-28
+activities.csv,A00054,activity_date,date_format_fixed,fix,17/10/2026,2026-10-17
+activities.csv,A00057,activity_date,date_format_fixed,fix,12/10/2026,2026-10-12
+activities.csv,A00057,activity_date,date_ambiguous,warn,12/10/2026,2026-10-12
+activities.csv,A00065,activity_date,date_format_fixed,fix,05-Oct-2026,2026-10-05
+activities.csv,A00071,activity_date,date_format_fixed,fix,07-Oct-2026,2026-10-07
+activities.csv,A00079,activity_date,date_format_fixed,fix,18-Oct-2026,2026-10-18
+activities.csv,A00089,activity_date,date_format_fixed,fix,30/10/2026,2026-10-30
+activities.csv,A00095,activity_date,date_format_fixed,fix,01/10/2026,2026-10-01
+activities.csv,A00095,activity_date,date_ambiguous,warn,01/10/2026,2026-10-01
+activities.csv,A00104,activity_date,date_format_fixed,fix,07/10/2026,2026-10-07
+activities.csv,A00104,activity_date,date_ambiguous,warn,07/10/2026,2026-10-07
+activities.csv,A00106,activity_date,activity_before_lead_created,warn,2026-04-20,lead created 2026-05-30
+activities.csv,A00107,activity_date,activity_before_lead_created,warn,2026-05-03,lead created 2026-05-30
+activities.csv,A00121,activity_date,date_format_fixed,fix,18-Oct-2026,2026-10-18
+activities.csv,A00128,activity_date,date_format_fixed,fix,07/08/2026,2026-08-07
+activities.csv,A00128,activity_date,date_ambiguous,warn,07/08/2026,2026-08-07
+activities.csv,A00151,activity_date,date_format_fixed,fix,11/10/2026,2026-10-11
+activities.csv,A00151,activity_date,date_ambiguous,warn,11/10/2026,2026-10-11
+activities.csv,A00153,activity_date,activity_before_lead_created,warn,2026-10-02,lead created 2026-10-19
+activities.csv,A00155,activity_date,activity_before_lead_created,warn,2026-09-18,lead created 2026-11-03
+activities.csv,A00157,activity_date,activity_before_lead_created,warn,2026-09-24,lead created 2026-09-25
+activities.csv,A00159,activity_date,date_format_fixed,fix,05-Oct-2026,2026-10-05
+activities.csv,A00165,activity_date,activity_before_lead_created,warn,2026-09-18,lead created 2026-09-25
+activities.csv,A00166,activity_date,activity_before_lead_created,warn,2026-09-23,lead created 2026-09-25
+activities.csv,A00170,activity_date,date_format_fixed,fix,26-Aug-2026,2026-08-26
+activities.csv,A00173,activity_date,date_format_fixed,fix,09-Nov-2026,2026-11-09
+activities.csv,A00182,activity_date,date_format_fixed,fix,21/10/2026,2026-10-21
+activities.csv,A00192,activity_date,activity_before_lead_created,warn,2026-10-08,lead created 2026-10-23
+activities.csv,A00203,activity_date,date_format_fixed,fix,16-Aug-2026,2026-08-16
+activities.csv,A00204,activity_date,date_format_fixed,fix,25/08/2026,2026-08-25
+activities.csv,A00213,activity_date,date_format_fixed,fix,24/10/2026,2026-10-24
+activities.csv,A00218,activity_date,date_format_fixed,fix,09-Oct-2026,2026-10-09
+activities.csv,A00238,activity_date,date_format_fixed,fix,05-Oct-2026,2026-10-05
+activities.csv,A00239,activity_date,date_format_fixed,fix,23/10/2026,2026-10-23
+activities.csv,A00257,activity_date,date_format_fixed,fix,01-Oct-2026,2026-10-01
+activities.csv,A00273,activity_date,activity_before_lead_created,warn,2026-09-27,lead created 2026-10-15
+activities.csv,A00274,activity_date,activity_before_lead_created,warn,2026-10-02,lead created 2026-10-15
+activities.csv,A00276,activity_date,date_format_fixed,fix,16-Oct-2026,2026-10-16
+activities.csv,A00277,activity_date,activity_before_lead_created,warn,2026-09-18,lead created 2026-10-15
+activities.csv,A00279,activity_date,activity_before_lead_created,warn,2026-09-30,lead created 2026-10-15
+activities.csv,A00281,activity_date,activity_before_lead_created,warn,2026-09-26,lead created 2026-10-15
+activities.csv,A00294,activity_date,date_format_fixed,fix,15/04/2026,2026-04-15
+activities.csv,A00296,activity_date,date_format_fixed,fix,19/10/2026,2026-10-19
+activities.csv,A00321,activity_date,date_format_fixed,fix,29-Oct-2026,2026-10-29
+activities.csv,A00322,activity_date,date_format_fixed,fix,30/10/2026,2026-10-30
+activities.csv,A00328,activity_date,date_format_fixed,fix,06/11/2026,2026-11-06
+activities.csv,A00328,activity_date,date_ambiguous,warn,06/11/2026,2026-11-06
+activities.csv,A00341,activity_date,activity_before_lead_created,warn,2025-12-18,lead created 2026-01-10
+activities.csv,A00344,activity_date,date_format_fixed,fix,31-Oct-2026,2026-10-31
+activities.csv,A00346,activity_date,date_format_fixed,fix,08/10/2026,2026-10-08
+activities.csv,A00346,activity_date,date_ambiguous,warn,08/10/2026,2026-10-08
+activities.csv,A00347,activity_date,date_format_fixed,fix,08/11/2026,2026-11-08
+activities.csv,A00347,activity_date,date_ambiguous,warn,08/11/2026,2026-11-08
+activities.csv,A00348,activity_date,date_format_fixed,fix,02-Oct-2026,2026-10-02
+activities.csv,A00351,activity_date,activity_before_lead_created,warn,2026-04-24,lead created 2026-05-09
+activities.csv,A00357,activity_date,date_format_fixed,fix,20-Oct-2026,2026-10-20
+activities.csv,A00359,activity_date,activity_before_lead_created,warn,2026-10-18,lead created 2026-11-06
+activities.csv,A00361,activity_date,date_format_fixed,fix,02/11/2026,2026-11-02
+activities.csv,A00361,activity_date,date_ambiguous,warn,02/11/2026,2026-11-02
+activities.csv,A00362,activity_date,activity_before_lead_created,warn,2026-10-03,lead created 2026-10-22
+activities.csv,A00364,activity_date,date_format_fixed,fix,25-Aug-2026,2026-08-25
+activities.csv,A00371,activity_date,activity_before_lead_created,warn,2026-10-09,lead created 2026-10-13
+activities.csv,A00372,activity_date,activity_before_lead_created,warn,2026-10-02,lead created 2026-10-13
+activities.csv,A00373,activity_date,date_format_fixed,fix,09-Oct-2026,2026-10-09
+activities.csv,A00373,activity_date,activity_before_lead_created,warn,2026-10-09,lead created 2026-10-13
+activities.csv,A00374,activity_date,activity_before_lead_created,warn,2026-10-10,lead created 2026-10-13
+activities.csv,A00375,activity_date,activity_before_lead_created,warn,2026-10-10,lead created 2026-10-13
+activities.csv,A00378,activity_date,activity_before_lead_created,warn,2026-09-23,lead created 2026-10-24
+activities.csv,A00388,activity_date,date_format_fixed,fix,10-Oct-2026,2026-10-10
+activities.csv,A00401,activity_date,activity_before_lead_created,warn,2026-09-04,lead created 2026-09-11
+activities.csv,A00407,activity_date,date_format_fixed,fix,03-Oct-2026,2026-10-03
+activities.csv,A00413,activity_date,date_format_fixed,fix,02/10/2026,2026-10-02
+activities.csv,A00413,activity_date,date_ambiguous,warn,02/10/2026,2026-10-02
+activities.csv,A00414,activity_date,date_format_fixed,fix,22/10/2026,2026-10-22
+activities.csv,A00415,activity_date,date_format_fixed,fix,09-Nov-2026,2026-11-09
+activities.csv,A00418,activity_date,date_format_fixed,fix,03/10/2026,2026-10-03
+activities.csv,A00418,activity_date,date_ambiguous,warn,03/10/2026,2026-10-03
+activities.csv,A00436,activity_date,date_format_fixed,fix,22/10/2026,2026-10-22
+activities.csv,A00440,activity_date,date_format_fixed,fix,03/10/2026,2026-10-03
+activities.csv,A00440,activity_date,date_ambiguous,warn,03/10/2026,2026-10-03
+activities.csv,A00457,activity_date,activity_before_lead_created,warn,2026-09-20,lead created 2026-09-24
+activities.csv,A00459,activity_date,date_format_fixed,fix,30/09/2026,2026-09-30
+activities.csv,A00469,activity_date,date_format_fixed,fix,01-Nov-2026,2026-11-01
+activities.csv,A00471,activity_date,activity_before_lead_created,warn,2025-11-18,lead created 2025-11-26
+activities.csv,A00492,activity_date,date_format_fixed,fix,22/10/2026,2026-10-22
+activities.csv,A00496,activity_date,date_format_fixed,fix,10/11/2026,2026-11-10
+activities.csv,A00496,activity_date,date_ambiguous,warn,10/11/2026,2026-11-10
+activities.csv,A00505,activity_date,date_format_fixed,fix,30-Oct-2026,2026-10-30
+activities.csv,A00519,activity_date,date_format_fixed,fix,14/10/2026,2026-10-14
+activities.csv,A00533,activity_date,date_format_fixed,fix,10/10/2026,2026-10-10
+activities.csv,A00538,activity_date,date_format_fixed,fix,26/08/2026,2026-08-26
+activities.csv,A00541,activity_date,date_format_fixed,fix,29-Jun-2026,2026-06-29
+activities.csv,A00544,activity_date,date_format_fixed,fix,17-Sep-2026,2026-09-17
+activities.csv,A00551,activity_date,date_format_fixed,fix,25/10/2026,2026-10-25
+activities.csv,A00554,activity_date,date_format_fixed,fix,19/08/2026,2026-08-19
+activities.csv,A00558,activity_date,date_format_fixed,fix,26/09/2026,2026-09-26
+activities.csv,A00569,activity_date,date_format_fixed,fix,05-Nov-2026,2026-11-05
+activities.csv,A00581,activity_date,date_format_fixed,fix,09-Oct-2026,2026-10-09
+activities.csv,A00583,activity_date,date_format_fixed,fix,21-Oct-2026,2026-10-21
+activities.csv,A00596,activity_date,date_format_fixed,fix,18-Sep-2026,2026-09-18
+activities.csv,A00602,activity_date,date_format_fixed,fix,30-Sep-2026,2026-09-30
+activities.csv,A00604,activity_date,date_format_fixed,fix,13/10/2026,2026-10-13
+activities.csv,A00606,activity_date,activity_before_lead_created,warn,2026-04-17,lead created 2026-05-08
+activities.csv,A00614,activity_date,activity_before_lead_created,warn,2026-10-08,lead created 2026-10-13
+activities.csv,A00615,activity_date,activity_before_lead_created,warn,2026-10-06,lead created 2026-10-13
+activities.csv,A00616,activity_date,date_format_fixed,fix,22/10/2026,2026-10-22
+activities.csv,A00624,activity_date,activity_before_lead_created,warn,2026-10-10,lead created 2026-10-15
+activities.csv,A00625,activity_date,activity_before_lead_created,warn,2026-10-07,lead created 2026-10-15
+activities.csv,A00626,activity_date,activity_before_lead_created,warn,2026-09-25,lead created 2026-11-05
+activities.csv,A00627,activity_date,activity_before_lead_created,warn,2026-10-26,lead created 2026-11-05
+activities.csv,A00631,activity_date,date_format_fixed,fix,15-Nov-2026,2026-11-15
+activities.csv,A00634,activity_date,date_format_fixed,fix,09-Nov-2026,2026-11-09
+activities.csv,A00643,activity_date,activity_before_lead_created,warn,2026-09-30,lead created 2026-10-02
+activities.csv,A00644,activity_date,activity_before_lead_created,warn,2026-09-23,lead created 2026-11-01
+activities.csv,A00649,activity_date,date_format_fixed,fix,19/10/2026,2026-10-19
+activities.csv,A00650,activity_date,date_format_fixed,fix,07-May-2026,2026-05-07
+activities.csv,A00653,activity_date,date_format_fixed,fix,13/11/2026,2026-11-13
+activities.csv,A00657,activity_date,activity_before_lead_created,warn,2026-10-27,lead created 2026-11-03
+activities.csv,A00658,activity_date,activity_before_lead_created,warn,2026-10-13,lead created 2026-10-23
+activities.csv,A00659,activity_date,activity_before_lead_created,warn,2025-12-29,lead created 2026-02-13
+activities.csv,A00660,activity_date,date_format_fixed,fix,04/11/2026,2026-11-04
+activities.csv,A00660,activity_date,date_ambiguous,warn,04/11/2026,2026-11-04
+activities.csv,A00670,activity_date,date_format_fixed,fix,04/10/2026,2026-10-04
+activities.csv,A00670,activity_date,date_ambiguous,warn,04/10/2026,2026-10-04
+activities.csv,A00678,activity_date,activity_before_lead_created,warn,2026-08-16,lead created 2026-09-02
+activities.csv,A00685,activity_date,activity_before_lead_created,warn,2026-10-02,lead created 2026-10-14
+activities.csv,A00686,activity_date,activity_before_lead_created,warn,2026-10-06,lead created 2026-10-14
+activities.csv,A00689,activity_date,activity_before_lead_created,warn,2026-10-04,lead created 2026-10-14
+activities.csv,A00692,activity_date,activity_before_lead_created,warn,2026-10-02,lead created 2026-10-06
+activities.csv,A00703,activity_date,date_format_fixed,fix,04-Oct-2026,2026-10-04
+activities.csv,A00704,activity_date,date_format_fixed,fix,07-Oct-2026,2026-10-07
+activities.csv,A00712,activity_date,date_format_fixed,fix,21/03/2026,2026-03-21
+activities.csv,A00713,activity_date,date_format_fixed,fix,22/07/2026,2026-07-22
+activities.csv,A00714,activity_date,date_format_fixed,fix,27-Mar-2026,2026-03-27
+activities.csv,A00719,activity_date,date_format_fixed,fix,05-Oct-2026,2026-10-05
+activities.csv,A00720,activity_date,date_format_fixed,fix,30/10/2026,2026-10-30
+activities.csv,A00727,activity_date,date_format_fixed,fix,05-Oct-2026,2026-10-05
+activities.csv,A00731,activity_date,date_format_fixed,fix,11-Oct-2026,2026-10-11
+activities.csv,A00744,activity_date,date_format_fixed,fix,03/11/2026,2026-11-03
+activities.csv,A00744,activity_date,date_ambiguous,warn,03/11/2026,2026-11-03
+activities.csv,A00747,activity_date,date_format_fixed,fix,17/10/2026,2026-10-17
+activities.csv,A00750,activity_date,date_format_fixed,fix,08/11/2026,2026-11-08
+activities.csv,A00750,activity_date,date_ambiguous,warn,08/11/2026,2026-11-08
+activities.csv,A00766,activity_date,date_format_fixed,fix,06-Oct-2026,2026-10-06
+activities.csv,A00767,activity_date,date_format_fixed,fix,13-Oct-2026,2026-10-13
+activities.csv,A00777,activity_date,date_format_fixed,fix,05/10/2026,2026-10-05
+activities.csv,A00777,activity_date,date_ambiguous,warn,05/10/2026,2026-10-05
+activities.csv,A00778,activity_date,date_format_fixed,fix,11/11/2026,2026-11-11
+activities.csv,A00780,activity_date,activity_before_lead_created,warn,2026-05-12,lead created 2026-06-05
+activities.csv,A00781,activity_date,date_format_fixed,fix,01/10/2026,2026-10-01
+activities.csv,A00781,activity_date,date_ambiguous,warn,01/10/2026,2026-10-01
+activities.csv,A00787,activity_date,date_format_fixed,fix,15-Oct-2026,2026-10-15
+activities.csv,A00790,activity_date,activity_before_lead_created,warn,2026-10-07,lead created 2026-10-22
+activities.csv,A00791,activity_date,date_format_fixed,fix,06-Nov-2026,2026-11-06
+activities.csv,A00794,activity_date,date_format_fixed,fix,05/11/2026,2026-11-05
+activities.csv,A00794,activity_date,date_ambiguous,warn,05/11/2026,2026-11-05
+activities.csv,A00799,activity_date,date_format_fixed,fix,09/11/2026,2026-11-09
+activities.csv,A00799,activity_date,date_ambiguous,warn,09/11/2026,2026-11-09
+activities.csv,A00800,activity_date,date_format_fixed,fix,16-Oct-2026,2026-10-16
+activities.csv,A00801,activity_date,date_format_fixed,fix,13/11/2026,2026-11-13
+activities.csv,A00810,activity_date,date_format_fixed,fix,30-Sep-2026,2026-09-30
+activities.csv,A00811,activity_date,date_format_fixed,fix,15-Oct-2026,2026-10-15
+activities.csv,A00815,activity_date,date_format_fixed,fix,26/06/2026,2026-06-26
+activities.csv,A00816,activity_date,activity_before_lead_created,warn,2026-05-14,lead created 2026-05-27
+activities.csv,A00817,activity_date,activity_before_lead_created,warn,2026-04-27,lead created 2026-05-27
+activities.csv,A00818,activity_date,date_format_fixed,fix,14/11/2026,2026-11-14
+activities.csv,A00819,activity_date,date_format_fixed,fix,23/09/2026,2026-09-23
+activities.csv,A00827,activity_date,activity_before_lead_created,warn,2026-08-21,lead created 2026-08-30
+activities.csv,A00834,activity_date,date_format_fixed,fix,09/10/2026,2026-10-09
+activities.csv,A00834,activity_date,date_ambiguous,warn,09/10/2026,2026-10-09
+activities.csv,A00835,activity_date,date_format_fixed,fix,27/10/2026,2026-10-27
+activities.csv,A00842,activity_date,date_format_fixed,fix,30-Oct-2026,2026-10-30
+activities.csv,A00857,activity_date,activity_before_lead_created,warn,2026-10-06,lead created 2026-10-22
+activities.csv,A00861,activity_date,date_format_fixed,fix,10/11/2026,2026-11-10
+activities.csv,A00861,activity_date,date_ambiguous,warn,10/11/2026,2026-11-10
+activities.csv,A00863,activity_date,activity_before_lead_created,warn,2026-09-27,lead created 2026-10-10
+activities.csv,A00864,activity_date,activity_before_lead_created,warn,2026-09-28,lead created 2026-10-10
+activities.csv,A00865,activity_date,activity_before_lead_created,warn,2026-10-08,lead created 2026-10-10
+activities.csv,A00866,activity_date,activity_before_lead_created,warn,2026-09-26,lead created 2026-10-10
+activities.csv,A00867,activity_date,activity_before_lead_created,warn,2026-06-19,lead created 2026-07-29
+activities.csv,A00880,activity_date,date_format_fixed,fix,13-Nov-2026,2026-11-13
+activities.csv,A00888,activity_date,date_format_fixed,fix,06-Nov-2026,2026-11-06
+activities.csv,A00897,activity_date,activity_before_lead_created,warn,2026-09-24,lead created 2026-10-28
+activities.csv,A00899,activity_date,activity_before_lead_created,warn,2026-02-22,lead created 2026-07-30
+activities.csv,A00901,activity_date,activity_before_lead_created,warn,2026-10-10,lead created 2026-10-23
+activities.csv,A00903,activity_date,date_format_fixed,fix,13-Oct-2026,2026-10-13
+activities.csv,A00904,activity_date,date_format_fixed,fix,11-Oct-2026,2026-10-11
+activities.csv,A00905,activity_date,date_format_fixed,fix,16-Oct-2026,2026-10-16
+activities.csv,A00919,activity_date,date_format_fixed,fix,10-Nov-2026,2026-11-10
+activities.csv,A00923,activity_date,date_format_fixed,fix,13-Nov-2026,2026-11-13
+activities.csv,A00923,lead_id,lead_id_remapped_to_master,fix,L9000,L0097
+activities.csv,A00924,activity_date,date_format_fixed,fix,13/11/2026,2026-11-13
+activities.csv,A00924,lead_id,lead_id_remapped_to_master,fix,L9000,L0097
+activities.csv,A00925,lead_id,lead_id_remapped_to_master,fix,L9001,L0134
+activities.csv,A00926,activity_date,date_format_fixed,fix,13-Nov-2026,2026-11-13
+activities.csv,A00926,lead_id,lead_id_remapped_to_master,fix,L9001,L0134
+activities.csv,A00927,lead_id,lead_id_remapped_to_master,fix,L9002,L0189
+activities.csv,A00928,lead_id,lead_id_remapped_to_master,fix,L9002,L0189
+activities.csv,A00929,lead_id,lead_id_remapped_to_master,fix,L9003,L0064
+activities.csv,A00930,lead_id,lead_id_remapped_to_master,fix,L9003,L0064
+activities.csv,A00931,lead_id,lead_id_remapped_to_master,fix,L9004,L0027
+activities.csv,A00932,lead_id,lead_id_remapped_to_master,fix,L9004,L0027
+activities.csv,A00933,activity_date,date_format_fixed,fix,13/11/2026,2026-11-13
+activities.csv,A00933,lead_id,lead_id_remapped_to_master,fix,L9005,L0084
+activities.csv,A00934,lead_id,lead_id_remapped_to_master,fix,L9005,L0084
+activities.csv,A00935,activity_date,date_format_fixed,fix,13-Nov-2026,2026-11-13
+activities.csv,A00935,lead_id,lead_id_remapped_to_master,fix,L9006,L0133
+activities.csv,A00936,activity_date,date_format_fixed,fix,14/11/2026,2026-11-14
+activities.csv,A00936,lead_id,lead_id_remapped_to_master,fix,L9006,L0133
+activities.csv,A00937,lead_id,lead_id_remapped_to_master,fix,L9007,L0150
+activities.csv,A00938,lead_id,lead_id_remapped_to_master,fix,L9007,L0150
+activities.csv,A00939,lead_id,lead_id_remapped_to_master,fix,L9008,L0050
+activities.csv,A00940,lead_id,lead_id_remapped_to_master,fix,L9008,L0050
+activities.csv,A00941,lead_id,lead_id_remapped_to_master,fix,L9009,L0211
+activities.csv,A00942,lead_id,lead_id_remapped_to_master,fix,L9009,L0211
+leads.csv,L0001,country,country_standardised,fix,USA,US
+leads.csv,L0002,phone,phone_country_mismatch,warn,+91 9877834855,+919877834855
+leads.csv,L0002,country,country_standardised,fix,USA,US
+leads.csv,L0003,phone,phone_country_mismatch,warn,+91 9820099059,+919820099059
+leads.csv,L0004,country,country_standardised,fix,US,US
+leads.csv,L0005,phone,phone_missing,warn,,
+leads.csv,L0005,country,country_standardised,fix,USA,US
+leads.csv,L0006,phone,phone_placeholder,fix,12345,
+leads.csv,L0006,country,country_standardised,fix,USA,US
+leads.csv,L0006,lead_status,casing_fixed,fix,CONVERTED,Converted
+leads.csv,L0007,phone,phone_placeholder,fix,12345,
+leads.csv,L0007,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0008,phone,phone_placeholder,fix,12345,
+leads.csv,L0008,country,country_standardised,fix,UK,GB
+leads.csv,L0009,phone,phone_missing,warn,,
+leads.csv,L0009,country,country_standardised,fix,india,IN
+leads.csv,L0009,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0010,phone,phone_placeholder,fix,12345,
+leads.csv,L0010,country,country_standardised,fix,US,US
+leads.csv,L0011,phone,phone_country_mismatch,warn,(588) 555-6363,+15885556363
+leads.csv,L0012,country,country_standardised,fix,india,IN
+leads.csv,L0013,phone,phone_missing,warn,,
+leads.csv,L0013,country,country_standardised,fix,US,US
+leads.csv,L0013,lead_status,casing_fixed,fix,new,New
+leads.csv,L0014,phone,phone_placeholder,fix,12345,
+leads.csv,L0014,country,country_standardised,fix,UAE,AE
+leads.csv,L0015,phone,phone_placeholder,fix,12345,
+leads.csv,L0015,country,country_standardised,fix,US,US
+leads.csv,L0016,phone,phone_missing,warn,,
+leads.csv,L0016,country,country_standardised,fix,UAE,AE
+leads.csv,L0017,country,country_standardised,fix,USA,US
+leads.csv,L0018,phone,phone_country_mismatch,warn,(957) 555-2625,+19575552625
+leads.csv,L0018,country,country_standardised,fix,IN,IN
+leads.csv,L0018,lead_status,casing_fixed,fix,QUALIFIED,Qualified
+leads.csv,L0019,phone,phone_placeholder,fix,12345,
+leads.csv,L0019,country,country_standardised,fix,USA,US
+leads.csv,L0020,phone,phone_country_mismatch,warn,+91 9864807553,+919864807553
+leads.csv,L0020,lead_status,casing_fixed,fix,new,New
+leads.csv,L0021,phone,phone_placeholder,fix,12345,
+leads.csv,L0021,country,country_standardised,fix,USA,US
+leads.csv,L0021,lead_status,casing_fixed,fix,CONVERTED,Converted
+leads.csv,L0022,phone,phone_country_mismatch,warn,+91 9855617282,+919855617282
+leads.csv,L0022,country,country_standardised,fix,UAE,AE
+leads.csv,L0023,phone,phone_placeholder,fix,12345,
+leads.csv,L0023,company_size,company_size_missing,warn,,
+leads.csv,L0024,phone,phone_country_mismatch,warn,(583) 555-8056,+15835558056
+leads.csv,L0024,country,country_standardised,fix,UAE,AE
+leads.csv,L0024,lead_status,casing_fixed,fix,new,New
+leads.csv,L0025,phone,phone_missing,warn,,
+leads.csv,L0025,country,country_standardised,fix,USA,US
+leads.csv,L0025,lead_status,casing_fixed,fix,lost,Lost
+leads.csv,L0026,phone,phone_placeholder,fix,12345,
+leads.csv,L0027,phone,phone_country_mismatch,warn,(679) 555-2233,+16795552233
+leads.csv,L0027,created_date,date_format_fixed,fix,01/09/2026,2026-09-01
+leads.csv,L0027,created_date,date_ambiguous,warn,01/09/2026,2026-09-01
+leads.csv,L0028,phone,phone_placeholder,fix,12345,
+leads.csv,L0028,country,country_standardised,fix,US,US
+leads.csv,L0028,company_size,company_size_missing,warn,,
+leads.csv,L0029,country,country_standardised,fix,india,IN
+leads.csv,L0031,phone,phone_missing,warn,,
+leads.csv,L0032,phone,phone_country_mismatch,warn,+91 9873655158,+919873655158
+leads.csv,L0032,country,country_standardised,fix,US,US
+leads.csv,L0033,created_date,date_format_fixed,fix,30-Mar-2026,2026-03-30
+leads.csv,L0034,phone,phone_country_mismatch,warn,+91 9816095815,+919816095815
+leads.csv,L0034,lead_status,casing_fixed,fix,DISQUALIFIED,Disqualified
+leads.csv,L0034,company_size,company_size_missing,warn,,
+leads.csv,L0035,country,country_standardised,fix,india,IN
+leads.csv,L0036,phone,phone_country_mismatch,warn,+91 9833286644,+919833286644
+leads.csv,L0036,country,country_standardised,fix,UK,GB
+leads.csv,L0037,phone,phone_placeholder,fix,12345,
+leads.csv,L0037,country,country_standardised,fix,UK,GB
+leads.csv,L0038,phone,phone_missing,warn,,
+leads.csv,L0039,phone,phone_placeholder,fix,12345,
+leads.csv,L0039,created_date,date_format_fixed,fix,21/12/2025,2025-12-21
+leads.csv,L0040,phone,phone_placeholder,fix,12345,
+leads.csv,L0041,phone,phone_country_mismatch,warn,+91 9877085942,+919877085942
+leads.csv,L0041,created_date,date_format_fixed,fix,06/07/2026,2026-07-06
+leads.csv,L0041,created_date,date_ambiguous,warn,06/07/2026,2026-07-06
+leads.csv,L0042,phone,phone_missing,warn,,
+leads.csv,L0042,country,country_standardised,fix,UK,GB
+leads.csv,L0042,created_date,date_format_fixed,fix,11-Sep-2026,2026-09-11
+leads.csv,L0043,phone,phone_placeholder,fix,12345,
+leads.csv,L0043,country,country_standardised,fix,UK,GB
+leads.csv,L0044,phone,phone_placeholder,fix,12345,
+leads.csv,L0044,country,country_standardised,fix,UK,GB
+leads.csv,L0045,phone,phone_placeholder,fix,12345,
+leads.csv,L0045,company_size,company_size_missing,warn,,
+leads.csv,L0046,phone,phone_missing,warn,,
+leads.csv,L0047,phone,phone_country_mismatch,warn,+91 9833173544,+919833173544
+leads.csv,L0047,country,country_standardised,fix,US,US
+leads.csv,L0048,phone,phone_placeholder,fix,12345,
+leads.csv,L0048,country,country_standardised,fix,india,IN
+leads.csv,L0049,phone,phone_country_mismatch,warn,+91 9846836194,+919846836194
+leads.csv,L0049,country,country_standardised,fix,UAE,AE
+leads.csv,L0050,phone,phone_missing,warn,,
+leads.csv,L0050,country,country_standardised,fix,US,US
+leads.csv,L0050,lead_status,casing_fixed,fix,working,Working
+leads.csv,L0051,phone,phone_missing,warn,,
+leads.csv,L0052,phone,phone_country_mismatch,warn,(246) 555-1637,+12465551637
+leads.csv,L0053,phone,phone_country_mismatch,warn,+91 9812232974,+919812232974
+leads.csv,L0053,country,country_standardised,fix,USA,US
+leads.csv,L0054,phone,phone_missing,warn,,
+leads.csv,L0055,phone,phone_missing,warn,,
+leads.csv,L0055,country,country_standardised,fix,USA,US
+leads.csv,L0056,phone,phone_country_mismatch,warn,(448) 555-1831,+14485551831
+leads.csv,L0056,country,country_standardised,fix,IN,IN
+leads.csv,L0056,created_date,date_format_fixed,fix,01-Apr-2026,2026-04-01
+leads.csv,L0057,phone,phone_missing,warn,,
+leads.csv,L0058,phone,phone_missing,warn,,
+leads.csv,L0058,country,country_standardised,fix,IN,IN
+leads.csv,L0059,phone,phone_placeholder,fix,12345,
+leads.csv,L0059,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0061,phone,phone_country_mismatch,warn,(899) 555-9835,+18995559835
+leads.csv,L0061,country,country_standardised,fix,IN,IN
+leads.csv,L0062,phone,phone_placeholder,fix,12345,
+leads.csv,L0063,phone,phone_missing,warn,,
+leads.csv,L0063,country,country_standardised,fix,india,IN
+leads.csv,L0064,phone,phone_country_mismatch,warn,(215) 555-4470,+12155554470
+leads.csv,L0064,country,country_standardised,fix,UK,GB
+leads.csv,L0065,phone,phone_missing,warn,,
+leads.csv,L0065,country,country_standardised,fix,UK,GB
+leads.csv,L0066,phone,phone_placeholder,fix,12345,
+leads.csv,L0067,country,country_standardised,fix,US,US
+leads.csv,L0068,phone,phone_country_mismatch,warn,(777) 555-1539,+17775551539
+leads.csv,L0069,country,country_standardised,fix,IN,IN
+leads.csv,L0070,phone,phone_missing,warn,,
+leads.csv,L0070,country,country_standardised,fix,india,IN
+leads.csv,L0071,phone,phone_placeholder,fix,12345,
+leads.csv,L0072,phone,phone_missing,warn,,
+leads.csv,L0072,country,country_standardised,fix,US,US
+leads.csv,L0073,phone,phone_country_mismatch,warn,(573) 555-2865,+15735552865
+leads.csv,L0073,country,country_standardised,fix,india,IN
+leads.csv,L0074,phone,phone_placeholder,fix,12345,
+leads.csv,L0075,phone,phone_country_mismatch,warn,+91 9825446483,+919825446483
+leads.csv,L0076,phone,phone_missing,warn,,
+leads.csv,L0076,country,country_standardised,fix,IN,IN
+leads.csv,L0077,phone,phone_placeholder,fix,12345,
+leads.csv,L0077,country,country_standardised,fix,UK,GB
+leads.csv,L0078,phone,phone_missing,warn,,
+leads.csv,L0079,phone,phone_country_mismatch,warn,+91 9828687800,+919828687800
+leads.csv,L0079,country,country_standardised,fix,USA,US
+leads.csv,L0080,phone,phone_missing,warn,,
+leads.csv,L0080,country,country_standardised,fix,IN,IN
+leads.csv,L0081,phone,phone_country_mismatch,warn,+91 9885986307,+919885986307
+leads.csv,L0081,country,country_standardised,fix,UK,GB
+leads.csv,L0081,company_size,company_size_missing,warn,,
+leads.csv,L0082,phone,phone_placeholder,fix,12345,
+leads.csv,L0082,country,country_standardised,fix,IN,IN
+leads.csv,L0083,phone,phone_country_mismatch,warn,+91 9828767690,+919828767690
+leads.csv,L0083,country,country_standardised,fix,UAE,AE
+leads.csv,L0084,company_size,company_size_missing,warn,,
+leads.csv,L0085,phone,phone_missing,warn,,
+leads.csv,L0086,phone,phone_country_mismatch,warn,+91 9880310522,+919880310522
+leads.csv,L0086,country,country_standardised,fix,US,US
+leads.csv,L0087,phone,phone_country_mismatch,warn,(245) 555-1201,+12455551201
+leads.csv,L0087,company_size,company_size_missing,warn,,
+leads.csv,L0088,phone,phone_placeholder,fix,12345,
+leads.csv,L0088,country,country_standardised,fix,USA,US
+leads.csv,L0088,company_size,company_size_missing,warn,,
+leads.csv,L0089,phone,phone_country_mismatch,warn,+91 9841966313,+919841966313
+leads.csv,L0089,country,country_standardised,fix,USA,US
+leads.csv,L0090,phone,phone_missing,warn,,
+leads.csv,L0090,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0091,phone,phone_placeholder,fix,12345,
+leads.csv,L0091,country,country_standardised,fix,IN,IN
+leads.csv,L0092,phone,phone_missing,warn,,
+leads.csv,L0092,lead_status,casing_fixed,fix,converted,Converted
+leads.csv,L0093,phone,phone_placeholder,fix,12345,
+leads.csv,L0093,country,country_standardised,fix,india,IN
+leads.csv,L0094,lead_status,casing_fixed,fix,QUALIFIED,Qualified
+leads.csv,L0095,phone,phone_country_mismatch,warn,(333) 555-6582,+13335556582
+leads.csv,L0096,phone,phone_placeholder,fix,12345,
+leads.csv,L0097,phone,phone_missing,warn,,
+leads.csv,L0098,phone,phone_country_mismatch,warn,+91 9812694823,+919812694823
+leads.csv,L0099,country,country_standardised,fix,IN,IN
+leads.csv,L0100,phone,phone_placeholder,fix,12345,
+leads.csv,L0100,country,country_standardised,fix,UK,GB
+leads.csv,L0100,created_date,date_format_fixed,fix,25/05/2026,2026-05-25
+leads.csv,L0100,company_size,company_size_missing,warn,,
+leads.csv,L0102,phone,phone_placeholder,fix,12345,
+leads.csv,L0103,phone,phone_country_mismatch,warn,+91 9891692326,+919891692326
+leads.csv,L0104,phone,phone_country_mismatch,warn,+91 9843486016,+919843486016
+leads.csv,L0104,created_date,date_format_fixed,fix,05/07/2026,2026-07-05
+leads.csv,L0104,created_date,date_ambiguous,warn,05/07/2026,2026-07-05
+leads.csv,L0105,phone,phone_missing,warn,,
+leads.csv,L0105,country,country_standardised,fix,US,US
+leads.csv,L0105,lead_status,casing_fixed,fix,WORKING,Working
+leads.csv,L0106,phone,phone_missing,warn,,
+leads.csv,L0106,created_date,date_format_fixed,fix,12/08/2025,2025-08-12
+leads.csv,L0106,created_date,date_ambiguous,warn,12/08/2025,2025-08-12
+leads.csv,L0107,phone,phone_missing,warn,,
+leads.csv,L0107,country,country_standardised,fix,india,IN
+leads.csv,L0107,lead_status,casing_fixed,fix,new,New
+leads.csv,L0108,phone,phone_country_mismatch,warn,(979) 555-3762,+19795553762
+leads.csv,L0108,country,country_standardised,fix,india,IN
+leads.csv,L0108,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0109,phone,phone_placeholder,fix,12345,
+leads.csv,L0109,country,country_standardised,fix,US,US
+leads.csv,L0110,country,country_standardised,fix,india,IN
+leads.csv,L0111,phone,phone_country_mismatch,warn,+91 9864996550,+919864996550
+leads.csv,L0111,country,country_standardised,fix,UK,GB
+leads.csv,L0112,phone,phone_missing,warn,,
+leads.csv,L0112,country,country_standardised,fix,UAE,AE
+leads.csv,L0113,phone,phone_placeholder,fix,12345,
+leads.csv,L0113,country,country_standardised,fix,USA,US
+leads.csv,L0114,phone,phone_placeholder,fix,12345,
+leads.csv,L0114,country,country_standardised,fix,USA,US
+leads.csv,L0114,lead_status,casing_fixed,fix,new,New
+leads.csv,L0115,phone,phone_country_mismatch,warn,+91 9814809280,+919814809280
+leads.csv,L0115,country,country_standardised,fix,UAE,AE
+leads.csv,L0115,created_date,date_format_fixed,fix,26/11/2025,2025-11-26
+leads.csv,L0116,phone,phone_country_mismatch,warn,+91 9898203489,+919898203489
+leads.csv,L0116,lead_status,casing_fixed,fix,converted,Converted
+leads.csv,L0116,created_date,date_format_fixed,fix,27/03/2026,2026-03-27
+leads.csv,L0117,phone,phone_country_mismatch,warn,+91 9887652255,+919887652255
+leads.csv,L0117,country,country_standardised,fix,UAE,AE
+leads.csv,L0118,phone,phone_placeholder,fix,12345,
+leads.csv,L0118,country,country_standardised,fix,USA,US
+leads.csv,L0119,country,country_standardised,fix,US,US
+leads.csv,L0119,created_date,date_format_fixed,fix,20-Nov-2025,2025-11-20
+leads.csv,L0120,phone,phone_missing,warn,,
+leads.csv,L0121,phone,phone_country_mismatch,warn,+91 9881202356,+919881202356
+leads.csv,L0122,phone,phone_placeholder,fix,12345,
+leads.csv,L0122,country,country_standardised,fix,india,IN
+leads.csv,L0123,phone,phone_country_mismatch,warn,+91 9848901209,+919848901209
+leads.csv,L0124,phone,phone_country_mismatch,warn,(426) 555-5140,+14265555140
+leads.csv,L0124,country,country_standardised,fix,UAE,AE
+leads.csv,L0125,phone,phone_country_mismatch,warn,(204) 555-6131,+12045556131
+leads.csv,L0127,phone,phone_placeholder,fix,12345,
+leads.csv,L0128,phone,phone_country_mismatch,warn,+91 9816232730,+919816232730
+leads.csv,L0128,country,country_standardised,fix,USA,US
+leads.csv,L0129,phone,phone_placeholder,fix,12345,
+leads.csv,L0131,country,country_standardised,fix,india,IN
+leads.csv,L0131,lead_status,casing_fixed,fix,working,Working
+leads.csv,L0132,phone,phone_missing,warn,,
+leads.csv,L0132,country,country_standardised,fix,india,IN
+leads.csv,L0133,phone,phone_missing,warn,,
+leads.csv,L0133,country,country_standardised,fix,US,US
+leads.csv,L0134,phone,phone_missing,warn,,
+leads.csv,L0135,phone,phone_placeholder,fix,12345,
+leads.csv,L0135,country,country_standardised,fix,india,IN
+leads.csv,L0136,country,country_standardised,fix,IN,IN
+leads.csv,L0137,country,country_standardised,fix,US,US
+leads.csv,L0138,phone,phone_missing,warn,,
+leads.csv,L0138,country,country_standardised,fix,USA,US
+leads.csv,L0139,country,country_standardised,fix,USA,US
+leads.csv,L0140,phone,phone_missing,warn,,
+leads.csv,L0140,country,country_standardised,fix,UK,GB
+leads.csv,L0141,phone,phone_missing,warn,,
+leads.csv,L0141,country,country_standardised,fix,USA,US
+leads.csv,L0141,lead_status,casing_fixed,fix,QUALIFIED,Qualified
+leads.csv,L0142,country,country_standardised,fix,IN,IN
+leads.csv,L0143,country,country_standardised,fix,USA,US
+leads.csv,L0144,phone,phone_country_mismatch,warn,(604) 555-5094,+16045555094
+leads.csv,L0145,phone,phone_missing,warn,,
+leads.csv,L0145,country,country_standardised,fix,US,US
+leads.csv,L0146,phone,phone_placeholder,fix,12345,
+leads.csv,L0146,country,country_standardised,fix,US,US
+leads.csv,L0147,phone,phone_country_mismatch,warn,+91 9816991067,+919816991067
+leads.csv,L0147,country,country_standardised,fix,US,US
+leads.csv,L0148,phone,phone_missing,warn,,
+leads.csv,L0149,phone,phone_missing,warn,,
+leads.csv,L0149,country,country_standardised,fix,IN,IN
+leads.csv,L0150,country,country_standardised,fix,IN,IN
+leads.csv,L0151,phone,phone_placeholder,fix,12345,
+leads.csv,L0151,country,country_standardised,fix,IN,IN
+leads.csv,L0152,phone,phone_missing,warn,,
+leads.csv,L0152,country,country_standardised,fix,india,IN
+leads.csv,L0153,phone,phone_country_mismatch,warn,+91 9822799546,+919822799546
+leads.csv,L0154,phone,phone_placeholder,fix,12345,
+leads.csv,L0154,country,country_standardised,fix,IN,IN
+leads.csv,L0155,phone,phone_missing,warn,,
+leads.csv,L0155,country,country_standardised,fix,UAE,AE
+leads.csv,L0156,phone,phone_country_mismatch,warn,(901) 555-7124,+19015557124
+leads.csv,L0156,country,country_standardised,fix,IN,IN
+leads.csv,L0156,lead_status,casing_fixed,fix,new,New
+leads.csv,L0157,phone,phone_placeholder,fix,12345,
+leads.csv,L0158,phone,phone_country_mismatch,warn,+91 9836692577,+919836692577
+leads.csv,L0158,country,country_standardised,fix,USA,US
+leads.csv,L0158,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0158,company_size,company_size_missing,warn,,
+leads.csv,L0159,phone,phone_placeholder,fix,12345,
+leads.csv,L0159,country,country_standardised,fix,india,IN
+leads.csv,L0161,phone,phone_country_mismatch,warn,(980) 555-5372,+19805555372
+leads.csv,L0162,phone,phone_country_mismatch,warn,+91 9840369856,+919840369856
+leads.csv,L0162,created_date,date_format_fixed,fix,09-Oct-2025,2025-10-09
+leads.csv,L0163,phone,phone_country_mismatch,warn,(492) 555-8558,+14925558558
+leads.csv,L0164,country,country_standardised,fix,USA,US
+leads.csv,L0164,created_date,date_format_fixed,fix,11-May-2025,2025-05-11
+leads.csv,L0165,phone,phone_missing,warn,,
+leads.csv,L0165,country,country_standardised,fix,india,IN
+leads.csv,L0165,lead_status,casing_fixed,fix,CONVERTED,Converted
+leads.csv,L0166,phone,phone_missing,warn,,
+leads.csv,L0166,country,country_standardised,fix,UAE,AE
+leads.csv,L0166,company_size,company_size_missing,warn,,
+leads.csv,L0167,phone,phone_missing,warn,,
+leads.csv,L0167,country,country_standardised,fix,IN,IN
+leads.csv,L0168,phone,phone_country_mismatch,warn,+91 9838058347,+919838058347
+leads.csv,L0168,lead_status,casing_fixed,fix,converted,Converted
+leads.csv,L0169,phone,phone_country_mismatch,warn,+91 9854800838,+919854800838
+leads.csv,L0169,country,country_standardised,fix,USA,US
+leads.csv,L0169,lead_status,casing_fixed,fix,new,New
+leads.csv,L0170,phone,phone_placeholder,fix,12345,
+leads.csv,L0170,country,country_standardised,fix,india,IN
+leads.csv,L0171,country,country_standardised,fix,US,US
+leads.csv,L0172,phone,phone_missing,warn,,
+leads.csv,L0172,lead_status,casing_fixed,fix,QUALIFIED,Qualified
+leads.csv,L0173,phone,phone_missing,warn,,
+leads.csv,L0173,country,country_standardised,fix,IN,IN
+leads.csv,L0174,phone,phone_missing,warn,,
+leads.csv,L0174,country,country_standardised,fix,india,IN
+leads.csv,L0175,phone,phone_missing,warn,,
+leads.csv,L0175,country,country_standardised,fix,UK,GB
+leads.csv,L0176,phone,phone_country_mismatch,warn,(757) 555-4869,+17575554869
+leads.csv,L0176,country,country_standardised,fix,UAE,AE
+leads.csv,L0177,country,country_standardised,fix,india,IN
+leads.csv,L0178,phone,phone_placeholder,fix,12345,
+leads.csv,L0179,phone,phone_country_mismatch,warn,(863) 555-1257,+18635551257
+leads.csv,L0180,phone,phone_country_mismatch,warn,+91 9859469782,+919859469782
+leads.csv,L0181,phone,phone_missing,warn,,
+leads.csv,L0181,country,country_standardised,fix,USA,US
+leads.csv,L0182,phone,phone_placeholder,fix,12345,
+leads.csv,L0182,created_date,date_format_fixed,fix,14-Oct-2025,2025-10-14
+leads.csv,L0183,phone,phone_placeholder,fix,12345,
+leads.csv,L0183,lead_status,casing_fixed,fix,LOST,Lost
+leads.csv,L0184,phone,phone_country_mismatch,warn,+91 9898099795,+919898099795
+leads.csv,L0184,country,country_standardised,fix,USA,US
+leads.csv,L0186,phone,phone_country_mismatch,warn,+91 9874174787,+919874174787
+leads.csv,L0186,lead_status,casing_fixed,fix,WORKING,Working
+leads.csv,L0187,phone,phone_placeholder,fix,12345,
+leads.csv,L0188,phone,phone_country_mismatch,warn,(323) 555-9943,+13235559943
+leads.csv,L0188,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0189,phone,phone_country_mismatch,warn,+91 9888112812,+919888112812
+leads.csv,L0189,country,country_standardised,fix,UAE,AE
+leads.csv,L0189,lead_status,casing_fixed,fix,new,New
+leads.csv,L0190,phone,phone_country_mismatch,warn,(661) 555-7750,+16615557750
+leads.csv,L0191,phone,phone_placeholder,fix,12345,
+leads.csv,L0192,phone,phone_country_mismatch,warn,(404) 555-7152,+14045557152
+leads.csv,L0192,country,country_standardised,fix,UK,GB
+leads.csv,L0193,phone,phone_placeholder,fix,12345,
+leads.csv,L0194,phone,phone_country_mismatch,warn,+91 9815935671,+919815935671
+leads.csv,L0194,country,country_standardised,fix,UK,GB
+leads.csv,L0194,lead_status,casing_fixed,fix,new,New
+leads.csv,L0195,phone,phone_placeholder,fix,12345,
+leads.csv,L0195,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0196,phone,phone_missing,warn,,
+leads.csv,L0197,country,country_standardised,fix,india,IN
+leads.csv,L0198,phone,phone_country_mismatch,warn,(335) 555-6021,+13355556021
+leads.csv,L0198,country,country_standardised,fix,UK,GB
+leads.csv,L0199,country,country_standardised,fix,US,US
+leads.csv,L0200,phone,phone_placeholder,fix,12345,
+leads.csv,L0200,country,country_standardised,fix,india,IN
+leads.csv,L0200,lead_status,casing_fixed,fix,converted,Converted
+leads.csv,L0201,phone,phone_country_mismatch,warn,+91 9890956358,+919890956358
+leads.csv,L0202,phone,phone_placeholder,fix,12345,
+leads.csv,L0202,country,country_standardised,fix,US,US
+leads.csv,L0203,phone,phone_missing,warn,,
+leads.csv,L0203,country,country_standardised,fix,UK,GB
+leads.csv,L0204,phone,phone_missing,warn,,
+leads.csv,L0204,country,country_standardised,fix,india,IN
+leads.csv,L0205,phone,phone_missing,warn,,
+leads.csv,L0205,country,country_standardised,fix,USA,US
+leads.csv,L0206,phone,phone_missing,warn,,
+leads.csv,L0206,country,country_standardised,fix,UK,GB
+leads.csv,L0206,created_date,date_format_fixed,fix,06/09/2026,2026-09-06
+leads.csv,L0206,created_date,date_ambiguous,warn,06/09/2026,2026-09-06
+leads.csv,L0207,phone,phone_placeholder,fix,12345,
+leads.csv,L0207,country,country_standardised,fix,IN,IN
+leads.csv,L0208,phone,phone_country_mismatch,warn,(556) 555-6770,+15565556770
+leads.csv,L0208,country,country_standardised,fix,UAE,AE
+leads.csv,L0208,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0209,phone,phone_missing,warn,,
+leads.csv,L0209,country,country_standardised,fix,UK,GB
+leads.csv,L0210,country,country_standardised,fix,IN,IN
+leads.csv,L0211,phone,phone_placeholder,fix,12345,
+leads.csv,L0211,country,country_standardised,fix,UK,GB
+leads.csv,L0212,phone,phone_placeholder,fix,12345,
+leads.csv,L0212,country,country_standardised,fix,UK,GB
+leads.csv,L0213,phone,phone_country_mismatch,warn,(804) 555-1739,+18045551739
+leads.csv,L0213,country,country_standardised,fix,UAE,AE
+leads.csv,L0213,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0214,phone,phone_missing,warn,,
+leads.csv,L0214,country,country_standardised,fix,IN,IN
+leads.csv,L0215,phone,phone_placeholder,fix,12345,
+leads.csv,L0215,country,country_standardised,fix,USA,US
+leads.csv,L0216,phone,phone_country_mismatch,warn,+91 9892466364,+919892466364
+leads.csv,L0216,country,country_standardised,fix,UK,GB
+leads.csv,L0217,phone,phone_country_mismatch,warn,(632) 555-1606,+16325551606
+leads.csv,L0218,phone,phone_missing,warn,,
+leads.csv,L0219,phone,phone_country_mismatch,warn,+91 9862744287,+919862744287
+leads.csv,L0219,country,country_standardised,fix,USA,US
+leads.csv,L0219,lead_status,casing_fixed,fix,new,New
+leads.csv,L0220,phone,phone_placeholder,fix,12345,
+leads.csv,L0220,country,country_standardised,fix,US,US
+leads.csv,L0221,phone,phone_missing,warn,,
+leads.csv,L0221,country,country_standardised,fix,UAE,AE
+leads.csv,L0221,lead_status,casing_fixed,fix,lost,Lost
+leads.csv,L0222,phone,phone_placeholder,fix,12345,
+leads.csv,L0222,country,country_standardised,fix,UK,GB
+leads.csv,L0223,phone,phone_country_mismatch,warn,(210) 555-8682,+12105558682
+leads.csv,L0224,phone,phone_placeholder,fix,12345,
+leads.csv,L0224,country,country_standardised,fix,US,US
+leads.csv,L0225,phone,phone_placeholder,fix,12345,
+leads.csv,L0225,country,country_standardised,fix,india,IN
+leads.csv,L0226,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0227,phone,phone_placeholder,fix,12345,
+leads.csv,L0227,country,country_standardised,fix,india,IN
+leads.csv,L0228,phone,phone_placeholder,fix,12345,
+leads.csv,L0228,country,country_standardised,fix,UAE,AE
+leads.csv,L0228,created_date,date_format_fixed,fix,02/08/2026,2026-08-02
+leads.csv,L0228,created_date,date_ambiguous,warn,02/08/2026,2026-08-02
+leads.csv,L0229,phone,phone_missing,warn,,
+leads.csv,L0230,phone,phone_missing,warn,,
+leads.csv,L0231,phone,phone_country_mismatch,warn,(509) 555-2435,+15095552435
+leads.csv,L0231,country,country_standardised,fix,IN,IN
+leads.csv,L0232,phone,phone_country_mismatch,warn,(988) 555-8592,+19885558592
+leads.csv,L0232,country,country_standardised,fix,IN,IN
+leads.csv,L0233,phone,phone_country_mismatch,warn,+91 9865792417,+919865792417
+leads.csv,L0234,phone,phone_placeholder,fix,12345,
+leads.csv,L0234,country,country_standardised,fix,india,IN
+leads.csv,L0235,phone,phone_country_mismatch,warn,+91 9816767531,+919816767531
+leads.csv,L0235,country,country_standardised,fix,UAE,AE
+leads.csv,L0236,phone,phone_placeholder,fix,12345,
+leads.csv,L0236,country,country_standardised,fix,india,IN
+leads.csv,L0236,lead_status,casing_fixed,fix,NEW,New
+leads.csv,L0237,phone,phone_missing,warn,,
+leads.csv,L0237,country,country_standardised,fix,US,US
+leads.csv,L0237,lead_status,casing_fixed,fix,new,New
+leads.csv,L0238,phone,phone_country_mismatch,warn,+91 9829539994,+919829539994
+leads.csv,L0238,created_date,date_format_fixed,fix,21/10/2026,2026-10-21
+leads.csv,L0239,phone,phone_missing,warn,,
+leads.csv,L0239,lead_status,casing_fixed,fix,qualified,Qualified
+leads.csv,L0239,company_size,company_size_missing,warn,,
+leads.csv,L0240,phone,phone_country_mismatch,warn,+91 9842392076,+919842392076
+leads.csv,L0240,country,country_standardised,fix,USA,US
+leads.csv,L9000,email,email_case_fixed,fix,Liam.Muller@Orbit-Logistics-34.Example.Com,liam.muller@orbit-logistics-34.example.com
+leads.csv,L9000,phone,phone_missing,warn,,
+leads.csv,L9001,email,email_padded,fix,  HANA.PATEL@BRIGHT-WORKS-57.EXAMPLE.COM ,hana.patel@bright-works-57.example.com
+leads.csv,L9001,email,email_case_fixed,fix,  HANA.PATEL@BRIGHT-WORKS-57.EXAMPLE.COM ,hana.patel@bright-works-57.example.com
+leads.csv,L9001,phone,phone_missing,warn,,
+leads.csv,L9002,email,email_case_fixed,fix,Isha.Singh@Pioneer-Labs-57.Example.Com,isha.singh@pioneer-labs-57.example.com
+leads.csv,L9002,phone,phone_missing,warn,,
+leads.csv,L9002,country,country_standardised,fix,UAE,AE
+leads.csv,L9002,lead_status,casing_fixed,fix,new,New
+leads.csv,L9003,email,email_padded,fix,  DEV.SILVA@SUMMIT-WORKS-27.EXAMPLE.COM ,dev.silva@summit-works-27.example.com
+leads.csv,L9003,email,email_case_fixed,fix,  DEV.SILVA@SUMMIT-WORKS-27.EXAMPLE.COM ,dev.silva@summit-works-27.example.com
+leads.csv,L9003,phone,phone_missing,warn,,
+leads.csv,L9003,country,country_standardised,fix,UK,GB
+leads.csv,L9004,email,email_case_fixed,fix,Lucas.Nguyen@Nova-Works-38.Example.Com,lucas.nguyen@nova-works-38.example.com
+leads.csv,L9004,phone,phone_missing,warn,,
+leads.csv,L9005,email,email_padded,fix,  NOAH.LEE@ZEN-FOODS-47.EXAMPLE.COM ,noah.lee@zen-foods-47.example.com
+leads.csv,L9005,email,email_case_fixed,fix,  NOAH.LEE@ZEN-FOODS-47.EXAMPLE.COM ,noah.lee@zen-foods-47.example.com
+leads.csv,L9005,phone,phone_missing,warn,,
+leads.csv,L9005,company_size,company_size_missing,warn,,
+leads.csv,L9006,email,email_case_fixed,fix,Rohan.Brown@Cedar-Studio-72.Example.Com,rohan.brown@cedar-studio-72.example.com
+leads.csv,L9006,phone,phone_missing,warn,,
+leads.csv,L9006,country,country_standardised,fix,US,US
+leads.csv,L9007,email,email_padded,fix,  SOFIA.PATEL@ZEN-FOODS-85.EXAMPLE.COM ,sofia.patel@zen-foods-85.example.com
+leads.csv,L9007,email,email_case_fixed,fix,  SOFIA.PATEL@ZEN-FOODS-85.EXAMPLE.COM ,sofia.patel@zen-foods-85.example.com
+leads.csv,L9007,phone,phone_missing,warn,,
+leads.csv,L9007,country,country_standardised,fix,IN,IN
+leads.csv,L9008,email,email_case_fixed,fix,Ethan.Muller@Zen-Labs-41.Example.Com,ethan.muller@zen-labs-41.example.com
+leads.csv,L9008,phone,phone_missing,warn,,
+leads.csv,L9008,country,country_standardised,fix,US,US
+leads.csv,L9008,lead_status,casing_fixed,fix,working,Working
+leads.csv,L9009,email,email_padded,fix,  DEV.ROY@NOVA-FOODS-46.EXAMPLE.COM ,dev.roy@nova-foods-46.example.com
+leads.csv,L9009,email,email_case_fixed,fix,  DEV.ROY@NOVA-FOODS-46.EXAMPLE.COM ,dev.roy@nova-foods-46.example.com
+leads.csv,L9009,phone,phone_missing,warn,,
+leads.csv,L9009,country,country_standardised,fix,UK,GB
+opportunities.csv,P00002,close_date,date_format_fixed,fix,11/08/2026,2026-08-11
+opportunities.csv,P00002,close_date,date_ambiguous,warn,11/08/2026,2026-08-11
+opportunities.csv,P00013,amount,amount_format_fixed,fix,"$60,000",60000.0
+opportunities.csv,P00016,amount,amount_format_fixed,fix,"$80,000",80000.0
+opportunities.csv,P00017,close_date,date_format_fixed,fix,17/01/2027,2027-01-17
+opportunities.csv,P00022,amount,amount_format_fixed,fix,"$60,000",60000.0
+opportunities.csv,P00023,amount,amount_format_fixed,fix,"$120,000",120000.0
+opportunities.csv,P00028,amount,amount_format_fixed,fix,"$60,000",60000.0
+opportunities.csv,P00032,amount,amount_format_fixed,fix,"$5,000",5000.0
+opportunities.csv,P00033,close_date,date_format_fixed,fix,15-Mar-2025,2025-03-15
+opportunities.csv,P00035,amount,amount_format_fixed,fix,"$48,000",48000.0
+opportunities.csv,P00035,close_date,date_format_fixed,fix,22/02/2027,2027-02-22
+opportunities.csv,P00036,close_date,date_format_fixed,fix,02/02/2027,2027-02-02
+opportunities.csv,P00038,close_date,date_format_fixed,fix,27/10/2026,2026-10-27
+opportunities.csv,P00048,close_date,date_format_fixed,fix,09/06/2026,2026-06-09
+opportunities.csv,P00048,close_date,date_ambiguous,warn,09/06/2026,2026-06-09
+opportunities.csv,P00049,close_date,date_format_fixed,fix,22/09/2025,2025-09-22
+opportunities.csv,P00054,close_date,date_format_fixed,fix,03/12/2026,2026-12-03
+opportunities.csv,P00054,close_date,date_ambiguous,warn,03/12/2026,2026-12-03
+opportunities.csv,P00060,close_date,date_format_fixed,fix,14/10/2026,2026-10-14
+opportunities.csv,P00061,amount,amount_format_fixed,fix,"$12,000",12000.0
+opportunities.csv,P00062,close_date,date_format_fixed,fix,15-Dec-2025,2025-12-15
+opportunities.csv,P00076,amount,amount_format_fixed,fix,"$120,000",120000.0
+opportunities.csv,P00077,close_date,date_format_fixed,fix,16-Jul-2026,2026-07-16
+opportunities.csv,P00078,close_date,date_format_fixed,fix,06/08/2026,2026-08-06
+opportunities.csv,P00078,close_date,date_ambiguous,warn,06/08/2026,2026-08-06
+opportunities.csv,P00099,close_date,date_format_fixed,fix,12-Nov-2026,2026-11-12
+orders.csv,O00001,contract_end_date,date_format_fixed,fix,30/10/2027,2027-10-30
+orders.csv,O00004,amount,amount_format_fixed,fix,"$24,000",24000.0
+orders.csv,O00004,order_date,date_format_fixed,fix,27/10/2026,2026-10-27
+orders.csv,O00005,amount,amount_format_fixed,fix,"$120,000",120000.0
+orders.csv,O00005,contract_end_date,date_format_fixed,fix,25-Dec-2026,2026-12-25
+orders.csv,O00006,amount,amount_format_fixed,fix,"$60,000",60000.0
+orders.csv,O00010,amount,amount_format_fixed,fix,"$60,000",60000.0
+orders.csv,O00010,order_date,date_format_fixed,fix,03-Jan-2026,2026-01-03
+orders.csv,O00010,contract_end_date,date_format_fixed,fix,03/01/2027,2027-01-03
+orders.csv,O00010,contract_end_date,date_ambiguous,warn,03/01/2027,2027-01-03
+orders.csv,O00012,amount,amount_format_fixed,fix,"$5,000",5000.0
+orders.csv,O00016,contract_end_date,date_format_fixed,fix,25/10/2027,2027-10-25
+orders.csv,O00029,contract_end_date,date_format_fixed,fix,06-Oct-2026,2026-10-06
+orders.csv,O00032,contract_end_date,date_format_fixed,fix,04/06/2027,2027-06-04
+orders.csv,O00032,contract_end_date,date_ambiguous,warn,04/06/2027,2027-06-04
+orders.csv,O00035,contract_end_date,date_format_fixed,fix,30/01/2026,2026-01-30
+orders.csv,O00036,amount,amount_format_fixed,fix,"$120,000",120000.0
+orders.csv,O00036,order_date,date_format_fixed,fix,10/11/2026,2026-11-10
+orders.csv,O00036,order_date,date_ambiguous,warn,10/11/2026,2026-11-10
+orders.csv,O00036,contract_end_date,date_format_fixed,fix,10-Nov-2027,2027-11-10
+orders.csv,O00041,contract_end_date,date_format_fixed,fix,13-Apr-2026,2026-04-13
+orders.csv,O00048,amount,amount_format_fixed,fix,"$12,000",12000.0
+orders.csv,O00052,amount,amount_format_fixed,fix,"$5,000",5000.0
+orders.csv,O00055,amount,amount_format_fixed,fix,"$12,000",12000.0
+orders.csv,O00056,order_date,date_format_fixed,fix,13-Apr-2025,2025-04-13
+orders.csv,O00057,contract_end_date,date_format_fixed,fix,28-Aug-2026,2026-08-28
+orders.csv,O00061,order_date,date_format_fixed,fix,22/05/2025,2025-05-22
+orders.csv,O00064,contract_end_date,date_format_fixed,fix,03-Aug-2026,2026-08-03
+orders.csv,O00065,amount,amount_format_fixed,fix,"$60,000",60000.0
+orders.csv,O00065,contract_end_date,date_format_fixed,fix,04-May-2027,2027-05-04
+tickets.csv,T00021,opened_date,date_format_fixed,fix,09-Feb-2026,2026-02-09
+tickets.csv,T00030,opened_date,date_format_fixed,fix,15-Feb-2026,2026-02-15
+tickets.csv,T00037,opened_date,date_format_fixed,fix,12/09/2026,2026-09-12
+tickets.csv,T00037,opened_date,date_ambiguous,warn,12/09/2026,2026-09-12
+tickets.csv,T00044,opened_date,date_format_fixed,fix,14-Nov-2026,2026-11-14
+tickets.csv,T00047,opened_date,date_format_fixed,fix,01/08/2026,2026-08-01
+tickets.csv,T00047,opened_date,date_ambiguous,warn,01/08/2026,2026-08-01
+tickets.csv,T00055,opened_date,date_format_fixed,fix,22/07/2026,2026-07-22
+tickets.csv,T00068,opened_date,date_format_fixed,fix,02/08/2026,2026-08-02
+tickets.csv,T00068,opened_date,date_ambiguous,warn,02/08/2026,2026-08-02
+tickets.csv,T00070,opened_date,date_format_fixed,fix,28/10/2026,2026-10-28

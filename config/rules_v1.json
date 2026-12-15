@@ -1,0 +1,216 @@
+{
+  "version": "v1",
+  "effective_from": "2026-01-01",
+  "description": "Baseline lifecycle rulebook. Rules are evaluated top to bottom; the FIRST match owns the lead, every other match is recorded as a cc team.",
+
+  "params": {
+    "sql_threshold": 60,
+    "mql_threshold": 30,
+    "hot_score": 80,
+    "hot_demo_days": 14,
+    "renewal_window_days": 90,
+    "onboarding_days": 90,
+    "dormant_days": 90,
+    "lost_cooloff_days": 90,
+    "enterprise_min_employees": 250,
+    "enterprise_min_deal": 50000
+  },
+
+  "scoring": {
+    "half_life_days": 30,
+    "lookback_days": 365,
+    "max_score": 100,
+    "weights": {
+      "demo_request": 30,
+      "meeting": 20,
+      "form_submit": 15,
+      "call": 8,
+      "email_open": 3,
+      "web_visit": 2
+    },
+    "caps": {
+      "demo_request": 60,
+      "meeting": 40,
+      "form_submit": 30,
+      "call": 16,
+      "email_open": 9,
+      "web_visit": 10
+    }
+  },
+
+  "sla_days": {"P1": 1, "P2": 3, "P3": 7, "P4": 30},
+
+  "teams": [
+    "Inside Sales",
+    "Enterprise Sales",
+    "Customer Success (Onboarding)",
+    "Service",
+    "Renewals",
+    "Win-back",
+    "Account Management",
+    "Marketing Nurture",
+    "Reactivation"
+  ],
+
+  "stages": {
+    "Customer - Support Escalation": {"group": "Customer", "order": 1},
+    "Customer - Renewal Due":        {"group": "Customer", "order": 2},
+    "Customer - Lapsed":             {"group": "Customer", "order": 3},
+    "Customer - Onboarding":         {"group": "Customer", "order": 4},
+    "Customer - Active":             {"group": "Customer", "order": 5},
+    "Opportunity":                   {"group": "Pipeline", "order": 6},
+    "Disqualified":                  {"group": "Closed",   "order": 7},
+    "SQL":                           {"group": "Pipeline", "order": 8},
+    "Lost":                          {"group": "Closed",   "order": 9},
+    "MQL":                           {"group": "Pipeline", "order": 10},
+    "Dormant":                       {"group": "Closed",   "order": 11},
+    "Subscriber":                    {"group": "Pipeline", "order": 12}
+  },
+
+  "segment_teams": {"Enterprise": "Enterprise Sales", "SMB": "Inside Sales", "Unknown": "Inside Sales"},
+
+  "contact_policy": [
+    {"when": {"fact": "critical_ticket_count", "op": ">=", "value": 1}, "value": "DO_NOT_MARKET",
+     "why": "open critical ticket: no marketing or sales emails until Service closes it"},
+    {"when": {"fact": "lead_status", "op": "==", "value": "Disqualified"}, "value": "DO_NOT_SELL",
+     "why": "disqualified by a rep: marketing newsletter only"},
+    {"value": "OK"}
+  ],
+
+  "rules": [
+    {
+      "id": "R010", "stage": "Customer - Support Escalation", "team": "Service",
+      "when": {"all": [
+        {"fact": "is_customer", "op": "==", "value": true},
+        {"fact": "critical_ticket_count", "op": ">=", "value": 1}
+      ]},
+      "priority": [{"value": "P1"}],
+      "reason": "Paying customer with {critical_ticket_count} critical open ticket(s) [{critical_ticket_summary}]; LTV {ltv_fmt}. Service fixes this before anyone sells or renews."
+    },
+    {
+      "id": "R020", "stage": "Customer - Renewal Due", "team": "Renewals", "cc_when_shadowed": true,
+      "when": {"all": [
+        {"fact": "is_customer", "op": "==", "value": true},
+        {"fact": "days_to_contract_end", "op": ">=", "value": 0},
+        {"fact": "days_to_contract_end", "op": "<=", "value": "$renewal_window_days"}
+      ]},
+      "priority": [
+        {"when": {"fact": "days_to_contract_end", "op": "<=", "value": 30}, "value": "P1"},
+        {"when": {"fact": "days_to_contract_end", "op": "<=", "value": 60}, "value": "P2"},
+        {"value": "P3"}
+      ],
+      "reason": "Contract ends {latest_contract_end} (in {days_to_contract_end} days); LTV {ltv_fmt} at stake."
+    },
+    {
+      "id": "R030", "stage": "Customer - Lapsed", "team": "Win-back", "cc_when_shadowed": true,
+      "when": {"all": [
+        {"fact": "is_customer", "op": "==", "value": true},
+        {"fact": "days_to_contract_end", "op": "<", "value": 0}
+      ]},
+      "priority": [
+        {"when": {"fact": "days_lapsed", "op": "<=", "value": 30}, "value": "P1"},
+        {"when": {"fact": "days_lapsed", "op": "<=", "value": 90}, "value": "P2"},
+        {"value": "P3"}
+      ],
+      "reason": "Contract lapsed on {latest_contract_end} ({days_lapsed} days ago) with no renewal order; LTV {ltv_fmt}."
+    },
+    {
+      "id": "R040", "stage": "Customer - Onboarding", "team": "Customer Success (Onboarding)", "cc_when_shadowed": true,
+      "when": {"all": [
+        {"fact": "is_customer", "op": "==", "value": true},
+        {"fact": "order_count", "op": "==", "value": 1},
+        {"fact": "days_since_first_order", "op": "<=", "value": "$onboarding_days"}
+      ]},
+      "priority": [
+        {"when": {"fact": "days_since_first_order", "op": "<=", "value": 14}, "value": "P1"},
+        {"value": "P2"}
+      ],
+      "reason": "New customer since {first_order_date} (day {days_since_first_order} of a {onboarding_days}-day onboarding window)."
+    },
+    {
+      "id": "R050", "stage": "Customer - Active", "team": "Account Management",
+      "when": {"fact": "is_customer", "op": "==", "value": true},
+      "priority": [
+        {"when": {"any": [
+          {"fact": "open_opp_count", "op": ">=", "value": 1},
+          {"fact": "score", "op": ">=", "value": "$sql_threshold"}
+        ]}, "value": "P2"},
+        {"value": "P3"}
+      ],
+      "reason": "Active customer, contract runs to {latest_contract_end} ({days_to_contract_end} days left); LTV {ltv_fmt}. {expansion_note}"
+    },
+    {
+      "id": "R060", "stage": "Opportunity", "team": {"by_segment": true}, "cc_when_shadowed": true,
+      "when": {"fact": "open_opp_count", "op": ">=", "value": 1},
+      "priority": [
+        {"when": {"any": [
+          {"fact": "open_opp_stage", "op": "==", "value": "Negotiation"},
+          {"fact": "days_to_close", "op": "<=", "value": 30}
+        ]}, "value": "P1"},
+        {"when": {"fact": "open_opp_stage", "op": "==", "value": "Proposal"}, "value": "P2"},
+        {"value": "P3"}
+      ],
+      "reason": "Open {open_opp_stage} opportunity worth {open_opp_amount_fmt}, expected close {next_close_date}; {segment} segment."
+    },
+    {
+      "id": "R070", "stage": "Disqualified", "team": "Marketing Nurture",
+      "when": {"fact": "lead_status", "op": "==", "value": "Disqualified"},
+      "priority": [{"value": "P4"}],
+      "reason": "A rep disqualified this lead. Low-touch newsletter only, excluded from sales outreach (score {score})."
+    },
+    {
+      "id": "R080", "stage": "SQL", "team": {"by_segment": true}, "cc_when_shadowed": true,
+      "when": {"any": [
+        {"fact": "score", "op": ">=", "value": "$sql_threshold"},
+        {"all": [
+          {"fact": "lead_status", "op": "==", "value": "Qualified"},
+          {"fact": "days_since_last_touch", "op": "<=", "value": "$dormant_days"}
+        ]},
+        {"fact": "days_since_demo_request", "op": "<=", "value": "$hot_demo_days"}
+      ]},
+      "priority": [
+        {"when": {"any": [
+          {"fact": "days_since_demo_request", "op": "<=", "value": 7},
+          {"fact": "score", "op": ">=", "value": "$hot_score"}
+        ]}, "value": "P1"},
+        {"value": "P2"}
+      ],
+      "reason": "Sales-ready: score {score}/100 (SQL at {sql_threshold}), status {lead_status}, last demo request {demo_request_txt}; {segment} segment."
+    },
+    {
+      "id": "R090", "stage": "Lost", "team": "Reactivation",
+      "when": {"fact": "is_lost", "op": "==", "value": true},
+      "priority": [
+        {"when": {"fact": "days_since_lost", "op": ">=", "value": "$lost_cooloff_days"}, "value": "P3"},
+        {"value": "P4"}
+      ],
+      "reason": "Lost ({lost_basis}) {days_since_lost} days ago; re-approach after a {lost_cooloff_days}-day cool-off."
+    },
+    {
+      "id": "R100", "stage": "MQL", "team": "Inside Sales",
+      "when": {"any": [
+        {"fact": "score", "op": ">=", "value": "$mql_threshold"},
+        {"all": [
+          {"fact": "lead_status", "op": "==", "value": "Working"},
+          {"fact": "days_since_last_touch", "op": "<=", "value": "$dormant_days"}
+        ]}
+      ]},
+      "priority": [{"value": "P3"}],
+      "reason": "Engaged: score {score}/100 (MQL at {mql_threshold}, SQL at {sql_threshold}), status {lead_status}. Inside Sales qualifies by phone."
+    },
+    {
+      "id": "R110", "stage": "Dormant", "team": "Reactivation",
+      "when": {"fact": "days_since_last_touch", "op": ">", "value": "$dormant_days"},
+      "priority": [{"value": "P4"}],
+      "reason": "No touch for {days_since_last_touch} days (dormant after {dormant_days})."
+    },
+    {
+      "id": "R999", "stage": "Subscriber", "team": "Marketing Nurture",
+      "priority": [
+        {"when": {"fact": "days_since_created", "op": "<=", "value": 7}, "value": "P2"},
+        {"value": "P3"}
+      ],
+      "reason": "Early-stage lead (score {score}/100, below MQL at {mql_threshold}); nurture until engaged."
+    }
+  ]
+}

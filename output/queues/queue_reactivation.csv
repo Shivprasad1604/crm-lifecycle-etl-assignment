@@ -1,0 +1,18 @@
+queue_rank,priority,respond_by,lead_id,first_name,last_name,company,email,phone,country_code,segment,stage,reason,score,value,days_to_contract_end,cc_teams,contact_policy,current_owner,rule_id
+1,P3,2026-11-23,L0061,Emma,Singh,Cedar Works 49,emma.singh@cedar-works-49.example.com,+18995559835,IN,Enterprise,Lost,Lost (opportunity closed lost on 2026-07-21) 118 days ago; re-approach after a 90-day cool-off.,0,0.0,,,OK,s.ali,R090
+2,P3,2026-11-23,L0072,Hana,Fox,Summit Works 14,hana.fox@summit-works-14.example.com,,US,SMB,Lost,"Lost (status Lost, last touch 2026-06-24) 145 days ago; re-approach after a 90-day cool-off.",0,0.0,,,OK,s.ali,R090
+3,P3,2026-11-23,L0110,Maya,Garcia,Blue Logistics 89,maya.garcia@blue-logistics-89.example.com,+919865938669,IN,SMB,Lost,Lost (opportunity closed lost on 2026-06-09) 160 days ago; re-approach after a 90-day cool-off.,0,0.0,,,OK,,R090
+4,P3,2026-11-23,L0183,Emma,Fox,Nova Finance 35,emma.fox@nova-finance-35.example.com,,US,SMB,Lost,Lost (opportunity closed lost on 2026-08-06) 102 days ago; re-approach after a 90-day cool-off.,0,0.0,,,OK,,R090
+5,P3,2026-11-23,L0221,Noah,Rossi,Bright Mobility 42,noah.rossi@bright-mobility-42.example.com,,AE,SMB,Lost,"Lost (status Lost, last touch 2026-07-29) 110 days ago; re-approach after a 90-day cool-off.",0,0.0,,,OK,a.rao,R090
+6,P4,2026-12-16,L0134,Hana,Patel,Bright Works 57,hana.patel@bright-works-57.example.com,,DE,SMB,Lost,Lost (opportunity closed lost on 2026-10-14) 33 days ago; re-approach after a 90-day cool-off.,5,0.0,,,OK,k.dsouza,R090
+7,P4,2026-12-16,L0007,Nina,Fox,North Works 54,nina.fox@north-works-54.example.com,,IN,Enterprise,Dormant,No touch for 257 days (dormant after 90).,0,0.0,,,OK,a.rao,R110
+8,P4,2026-12-16,L0025,Zara,Walker,Zen Labs 30,zara.walker@zen-labs-30.example.com,,US,Enterprise,Lost,Lost (opportunity closed lost on 2026-08-28) 80 days ago; re-approach after a 90-day cool-off.,0,0.0,,,OK,k.dsouza,R090
+9,P4,2026-12-16,L0054,Emma,Kapoor,Zen Works 95,emma.kapoor@zen-works-95.example.com,,DE,SMB,Dormant,No touch for 265 days (dormant after 90).,0,0.0,,,OK,k.dsouza,R110
+10,P4,2026-12-16,L0077,Omar,Das,Zen Logistics 46,omar.das@zen-logistics-46.example.com,,GB,SMB,Dormant,No touch for 215 days (dormant after 90).,0,0.0,,,OK,s.ali,R110
+11,P4,2026-12-16,L0115,Sofia,Walker,Blue Health 52,sofia.walker@blue-health-52.example.com,+919814809280,AE,Enterprise,Dormant,No touch for 355 days (dormant after 90).,0,0.0,,,OK,,R110
+12,P4,2026-12-16,L0128,Ethan,Kapoor,Apex Foods 61,ethan.kapoor@apex-foods-61.example.com,+919816232730,US,Enterprise,Dormant,No touch for 323 days (dormant after 90).,0,0.0,,,OK,m.chen,R110
+13,P4,2026-12-16,L0164,Olivia,Khan,Cedar Foods 42,olivia.khan@cedar-foods-42.example.com,+13835558433,US,Enterprise,Dormant,No touch for 193 days (dormant after 90).,0,0.0,,,OK,,R110
+14,P4,2026-12-16,L0171,Maya,Kapoor,Nova Mobility 93,maya.kapoor@nova-mobility-93.example.com,+17485551306,US,Enterprise,Dormant,No touch for 276 days (dormant after 90).,0,0.0,,,OK,m.chen,R110
+15,P4,2026-12-16,L0194,Zara,Roy,Bright Mobility 1,zara.roy@bright-mobility-1.example.com,+919815935671,GB,Enterprise,Dormant,No touch for 136 days (dormant after 90).,0,0.0,,,OK,a.rao,R110
+16,P4,2026-12-16,L0202,Emma,Costa,Bright Mobility 77,emma.costa@bright-mobility-77.example.com,,US,SMB,Dormant,No touch for 269 days (dormant after 90).,0,0.0,,,OK,s.ali,R110
+17,P4,2026-12-16,L0237,Emma,Sharma,Summit Works 44,emma.sharma@summit-works-44.example.com,,US,SMB,Dormant,No touch for 345 days (dormant after 90).,0,0.0,,,OK,k.dsouza,R110

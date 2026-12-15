@@ -1,0 +1,11 @@
+master_lead_id,merged_lead_id,match_key,master_created,merged_created,fields_taken_from_merged
+L0027,L9004,email:lucas.nguyen@nova-works-38.example.com,2026-09-01,2026-11-12,
+L0050,L9008,email:ethan.muller@zen-labs-41.example.com,2026-06-20,2026-11-12,
+L0064,L9003,email:dev.silva@summit-works-27.example.com,2025-09-26,2026-11-12,
+L0084,L9005,email:noah.lee@zen-foods-47.example.com,2026-01-10,2026-11-12,
+L0097,L9000,email:liam.muller@orbit-logistics-34.example.com,2026-01-23,2026-11-13,
+L0133,L9006,email:rohan.brown@cedar-studio-72.example.com,2025-09-21,2026-11-15,
+L0134,L9001,email:hana.patel@bright-works-57.example.com,2025-08-16,2026-11-12,
+L0150,L9007,email:sofia.patel@zen-foods-85.example.com,2026-08-25,2026-11-15,
+L0189,L9002,email:isha.singh@pioneer-labs-57.example.com,2026-10-22,2026-11-12,
+L0211,L9009,email:dev.roy@nova-foods-46.example.com,2026-09-16,2026-11-12,
